@@ -16,8 +16,8 @@ database, no monthly fee.
   `https://plugforms.com/f/SITE_ID_HERE` with the hidden `_ts`/`_hp`
   anti-spam fields (honeypot + <1.5s timing rejection is built in).
 - `app/layout.tsx`, `app/globals.css` — minimal App Router shell and styles.
-- `CLAUDE.md` and `.cursorrules` — AI-assistant instructions so Claude or
-  Cursor can rebrand the page and wire your own PlugForms site id.
+- Agent rebranding instructions — see the "AI-assistant rebranding rules"
+  section below (works with Claude, Cursor, or any coding agent).
 
 ## Setup (2 minutes)
 
@@ -60,6 +60,17 @@ the form snippet." Or run it from this repo:
 ```bash
 npm run mcp
 ```
+
+## AI-assistant rebranding rules
+
+When using Claude, Cursor, or another coding agent to rebrand this starter:
+
+- Replace the placeholder product name "LaunchPad AI" in `app/page.tsx`
+  and `app/contact-form.tsx` with your product name; update the hero copy.
+- Keep the form posting to `https://plugforms.com/f/<SITE_ID>` with fields
+  `name`, `email`, `phone`, `message`, `find_us`, and never remove the hidden
+  `_ts`/`_hp` anti-spam fields.
+- Factual copy only: don't invent testimonials, stats, or unverified claims.
 
 ## Why PlugForms?
 
